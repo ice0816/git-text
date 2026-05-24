@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/basic--code.iml" filepath="$PROJECT_DIR$/basic--code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day03code/day03code.iml" filepath="$PROJECT_DIR$/day03code/day03code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day04code/day04code.iml" filepath="$PROJECT_DIR$/day04code/day04code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day05code/day05code.iml" filepath="$PROJECT_DIR$/day05code/day05code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day06code/day06code.iml" filepath="$PROJECT_DIR$/day06code/day06code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day07code/day07code.iml" filepath="$PROJECT_DIR$/day07code/day07code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day08code/day08code.iml" filepath="$PROJECT_DIR$/day08code/day08code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day09code/day09code.iml" filepath="$PROJECT_DIR$/day09code/day09code.iml" />
+    </modules>
+  </component>
+</project>
