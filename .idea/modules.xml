@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/FaceObject.iml" filepath="$PROJECT_DIR$/FaceObject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentSystem/StudentSystem.iml" filepath="$PROJECT_DIR$/StudentSystem/StudentSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day09code/day09code.iml" filepath="$PROJECT_DIR$/day09code/day09code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day10code/day10code.iml" filepath="$PROJECT_DIR$/day10code/day10code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day11code/day11code.iml" filepath="$PROJECT_DIR$/day11code/day11code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day12code/day12code.iml" filepath="$PROJECT_DIR$/day12code/day12code.iml" />
+    </modules>
+  </component>
+</project>
